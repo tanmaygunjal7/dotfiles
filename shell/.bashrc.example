@@ -1,0 +1,14 @@
+# Minimal Bash entry point. Copy to ~/.bashrc or merge into your existing one.
+
+# Load shared aliases if the dotfiles repo is present.
+if [ -f "$HOME/dotfiles/shell/aliases.sh" ]; then
+  . "$HOME/dotfiles/shell/aliases.sh"
+fi
+
+# Sensible history: ignore duplicates, keep plenty of it.
+export HISTCONTROL=ignoredups:erasedups
+export HISTSIZE=5000
+export HISTFILESIZE=10000
+
+# Default editor
+export EDITOR="code --wait"
