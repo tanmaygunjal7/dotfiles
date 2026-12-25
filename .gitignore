@@ -1,0 +1,38 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials.json
+secrets.*
+*.token
+
+# Machine-local config
+*.local
+.gitconfig.local
+.local/
+
+# Backups created by the installer
+*.bak-*
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor noise
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*~
+
+# Language noise
+__pycache__/
+*.pyc
+node_modules/
