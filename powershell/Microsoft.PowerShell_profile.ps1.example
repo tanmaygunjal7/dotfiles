@@ -1,0 +1,14 @@
+# PowerShell equivalents of shell/aliases.sh for Windows.
+# Copy to $PROFILE, or merge into your existing profile.
+
+function gs { git status -sb }
+function ga { git add @args }
+function gc { git commit @args }
+function gp { git push @args }
+function gl { git log --oneline --graph --decorate -20 }
+function gd { git diff @args }
+
+function py { python @args }
+function ll { Get-ChildItem -Force @args }
+
+$env:EDITOR = "code --wait"
